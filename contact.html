@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Contact - Teo Khei Shen</title>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="contact.css">
+    </head>
+  
+    <body>
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="background.mp4" type="video/mp4">
+        </video>
+        <header class="header">
+            <a href="home.html" class="logo">KS</a>
+            <nav class="navbar">
+                <a href="aboutme.html">About Me</a>
+                <a href="Skills.html">Skills</a>
+                <a href="project.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <div class="contact-container">
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact-left" id="contact-form">
+                <div class="contact-left-title">
+                    <h2>Get In Touch</h2>
+                    <hr>
+                </div>
+                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                <input type="text" name="name" placeholder="Your Name" class="contact-input" required>
+                <input type="email" name="email" placeholder="Your Email" class="contact-input" required>
+                <textarea name="message" placeholder="Your Message" class="contact-input" required></textarea>
+                <button type="submit">Submit<img src="button.png" alt="button"></button>
+            </form>
+            <div class="contact-right">
+                <img src="email.png" alt="email">
+                <div class="contact-item">
+                    <img src="whatsapp.png" alt="WhatsApp">
+                    <a href="https://api.whatsapp.com/send?phone=601136003886">01136003886</a>
+                </div>
+                <div class="contact-item">
+                    <img src="email2.png" alt="Email">
+                    <a href="mailto:23060130@imail.sunway.edu.my">23060130@imail.sunway.edu.my</a>
+                </div>
+                <div class="contact-item">
+                    <img src="instagram.png" alt="Instagram">
+                    <a href="https://www.instagram.com/jasonnn_0221?igsh=YWNmN3Z0ejlhZ2Rk&utm_source=qr">jasonnn_0221</a>
+                </div>
+            </div>
+        </div>
+        <script src="contact.js"></script>
+    </body>
+</html>

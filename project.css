@@ -1,0 +1,173 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #032b42;
+}
+
+.header {  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #ddd7d7;
+}
+
+.navbar {
+    display: flex;
+    gap: 65px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #dad8d8;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: steelblue;
+}
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.25; 
+}
+
+.flex-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+    padding-top: 60px;
+}
+.flex-items{
+    position: relative;
+    width: 320px;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    transform: scale(1);
+    transition: transform 0.5s ease;   
+}
+.flex-items:hover{ 
+    transform: scale(1.03); 
+}
+.card-img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.flex-items:hover .card-img img {
+    transform: scale(1.1);
+}
+
+.card-overlay {
+    position: absolute;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(3, 43, 66, 0.9), rgba(3, 43, 66, 0.2));
+    color: white;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.flex-items:hover .card-overlay {
+    opacity: 1;
+}
+
+.card-overlay h3 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+}
+
+.card-overlay p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.card-overlay a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #3498db;
+    padding: 8px 14px;
+    border-radius: 6px;
+    align-self: flex-start;
+    transition: background-color 0.3s ease;
+}
+
+.card-overlay a:hover {
+    background-color: #216a94;
+}
+
+h2{
+    text-align: center;
+    font-weight: 600;
+    font-size: 30px;
+    color: #dad8d8;
+    margin-bottom: 10px;
+}
+hr{
+    border: none;
+    width: 150px;
+    height: 5px;
+    background-color: #3498db;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+h3{
+    font-weight: 500;
+    font-size: 18px;
+    color: #000000;
+    margin-left: 10px;
+}
+.flex-items a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #3498db;
+    padding: 8px 16px;
+    margin-left: 10px;
+    border-radius: 8px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+.flex-items a:hover {
+    background-color: #032b42;
+}
+@media (max-width: 800px) {
+    .flex-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

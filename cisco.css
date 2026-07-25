@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #032b42;
+}
+
+.header {  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+.header button{
+    display: inline-flex;
+    width: 120px;
+    height: 40px;
+    background-color: dodgerblue;
+    border: 2px solid dodgerblue;
+    border-radius: 40px;
+    letter-spacing: 1px;
+    justify-content: center;   
+    align-items: center;
+}
+.header button a{
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #dad8d8;
+}
+
+.header button:hover{
+    background-color: rgb(9, 80, 116);
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #ddd7d7;
+}
+
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.25; 
+}
+
+.intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 40px auto 20px;
+    padding: 0 20px;
+}
+
+.intro h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #dad8d8;
+}
+
+.intro p {
+    font-size: 18px;
+    color: #c0c0c0;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.image-card {
+    background-color: #ffffff;
+    color: #000;
+    border-radius: 10px;
+    max-width: 350px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s ease;
+}
+
+.image-card:hover {
+    transform: translateY(-8px);
+}
+
+.image-card img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+.image-card p {
+    padding: 15px;
+    font-size: 15px;
+}
+
+@media (max-width: 800px) {
+    .body {
+        flex-direction: column;
+        align-items: center;
+    }
+}

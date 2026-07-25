@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #032b42;
+}
+
+.header {  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #ddd7d7;
+}
+
+.navbar {
+    display: flex;
+    gap: 65px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #dad8d8;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: steelblue;
+}
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.25; 
+}
+
+.contact-container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.contact-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+.contact-left-title h2{
+    font-weight: 500;
+    font-size: 40px;
+    color: #dad8d8;
+    margin-bottom: 5px;
+}
+.contact-left-title hr{
+    border: none;
+    width: 150px;
+    height: 5px;
+    background-color: #3498db;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.contact-input{
+    width: 400px;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding-left: 25px;
+    font-weight: 500px;
+    border-radius: 50px;
+}
+.contact-left textarea{
+    height: 140px;
+    padding-top: 15px;
+    border-radius: 20px;
+}
+.contact-input:focus{
+    border: 2px solid #3498db;
+}
+.contact-input::placeholder{
+    color: #dad8d8;
+}
+button{
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 16px;
+    gap: 10px;
+    border: none;
+    border-radius: 50px;
+    border: 2px solid dodgerblue;
+    background-color: #3498db;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(9, 80, 116);
+}
+.contact-left img{
+    height: 15px;
+}
+
+.contact-right img{
+    width: 300px;
+}
+
+.contact-item img{
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+}
+.contact-right {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    padding-top: 30px;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    background-color: #033d5a;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;  
+}
+.contact-item:hover {
+    transform: translateY(-5px);
+    background-color: #3498db;
+}
+.contact-item a{
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #dad8d8;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 20px;
+        height: auto;
+        text-align: center;
+    }
+}
